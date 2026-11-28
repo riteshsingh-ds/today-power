@@ -1,0 +1,13 @@
+"""Importing this package registers every generator module."""
+from .registry import REGISTRY  # noqa: F401
+from . import python_gen  # noqa: F401
+from . import dsa_gen  # noqa: F401
+from . import dbms_gen  # noqa: F401
+from . import stats_gen  # noqa: F401
+from . import rlang_gen  # noqa: F401
+from . import ml_gen  # noqa: F401
+from . import maths_gen  # noqa: F401
+from . import os_gen  # noqa: F401
+from . import cn_gen  # noqa: F401
+from . import apt_gen  # noqa: F401
+from . import digital_gen  # noqa: F401
