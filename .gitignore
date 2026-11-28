@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+brain_challenge.db
+.DS_Store
+.streamlit/secrets.toml
+data/*.db
+data/*.db-*
+.pytest_cache/
